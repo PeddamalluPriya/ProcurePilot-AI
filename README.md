@@ -1,13 +1,12 @@
 # 🧭 ProcurePilot AI
 **Intelligent Supplier Quotation Analysis and Negotiation**
 
-[![Live App](https://img.shields.io/badge/Live%20App-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://YOUR-APP.streamlit.app)
-[![Interactive Tour](https://img.shields.io/badge/Interactive%20Tour-GitHub%20Pages-2F80FF)](https://YOUR-USERNAME.github.io/ProcurePilotAI/)
-![Python](https://img.shields.io/badge/Python-3.10--3.12-3776AB?logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
+> **Multiple suppliers. Different quotations. Hidden costs. Conflicting specifications.**
+> A lower price doesn't always mean a better deal. Hidden costs, mismatched specifications, and varying supplier terms can make procurement decisions more complex than they appear.
 
-> **Smarter Procurement. Better Decisions. Stronger Negotiations.**
-> A procurement decision-support prototype. **All suppliers, prices, stock and locations are synthetic demo data.** The buyer always decides; the app never places orders, makes payments or contacts suppliers.
+ProcurePilot AI simplifies the procurement journey by combining data analytics, machine learning, and structured decision-making to help buyers evaluate suppliers beyond the price tag.It transforms complex procurement data into actionable insights, enabling smarter supplier selection and more informed negotiation strategies.
+
+Discover. Compare. Evaluate. Negotiate
 
 🔗 **[Try the live app](https://YOUR-APP.streamlit.app)** · 🎬 **[Interactive tour](https://YOUR-USERNAME.github.io/ProcurePilotAI/)** · 🖥️ **[Slide-style tour](https://YOUR-USERNAME.github.io/ProcurePilotAI/slides.html)**
 
@@ -107,4 +106,4 @@ Last local run: **33 passed, 0 failed, 0 skipped** (see `reports/testing_report.
 - The app prefers `artifacts/deep_learning/fine_tuned_sentence_transformer` if it exists, otherwise falls back to the pretrained model. Training never runs during Streamlit reruns, and no trained results are claimed unless you run it and report the measured metrics.
 
 ## Author
-**[YOUR NAME]** · [LinkedIn](https://linkedin.com/in/YOUR-PROFILE) · [Email](mailto:YOUR-EMAIL)
+**Priya Peddamallu** · [LinkedIn](https://www.linkedin.com/in/priyapeddamallu/) · [Email](peddamallusaipriya@gmail.com)
