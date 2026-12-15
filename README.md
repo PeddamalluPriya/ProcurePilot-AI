@@ -65,7 +65,7 @@ Prototype on synthetic data. The embedding model is **pretrained, not fine-tuned
 OCR for scanned quotations · fine-tuning on real labelled data · counteroffer lifecycle and messaging · LLM-assisted policy answers · live supplier integrations · purchase-order and payment integrations · richer analytics
 
 ## Documentation
-[Architecture](docs/architecture.md) · [Database](docs/database_schema.md) · [Decision Engine](docs/decision_engine.md) · [AI/ML Methodology](docs/ai_ml_methodology.md) · [User Guide](docs/user_guide.md) · [Known Limitations](docs/known_limitations.md) · [Evaluation report](reports/evaluation_report.md)
+[Architecture](docs/architecture.md) · [Database](docs/database_schema.md) · [Decision Engine](docs/decision_engine.md) · [AI/ML Methodology](docs/ai_ml_methodology.md) · [User Guide](docs/user_guide.md) · [Known Limitations](docs/known_limitations.md)
 
 ## Full setup (Windows PowerShell)
 Python 3.10–3.12 recommended.
