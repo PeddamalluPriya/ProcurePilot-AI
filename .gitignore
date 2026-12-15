@@ -1,0 +1,20 @@
+# environments
+.venv/
+venv/
+env/
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# secrets & local data
+.env
+.streamlit/secrets.toml
+database/*.db
+*.sqlite3
+# large model files (the app falls back to the pretrained model without them)
+artifacts/deep_learning/fine_tuned_sentence_transformer/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

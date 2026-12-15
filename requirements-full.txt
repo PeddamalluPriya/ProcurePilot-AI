@@ -1,0 +1,17 @@
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+pydantic>=2.7,<3.0
+python-dotenv>=1.0,<2.0
+pytest>=8.0,<9.0
+openpyxl>=3.1,<4.0
+pdfplumber>=0.11,<1.0
+reportlab>=4.0,<6.0  # Used by the PDF-ingestion test to generate sample PDFs
+scikit-learn>=1.5,<2.0
+streamlit>=1.38,<2.0
+plotly>=5.24,<7.0
+python-pptx>=0.6.23,<2.0
+# Optional enhancements (not required by deterministic fallback):
+sentence-transformers>=3.0,<6.0
+rank-bm25>=0.2,<1.0
+groq>=0.11,<2.0
+langgraph>=0.2,<2.0
