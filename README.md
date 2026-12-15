@@ -14,14 +14,13 @@
 ## The problem
 The cheapest unit price is often not the cheapest decision. In an illustrative 500-unit example, Supplier A (₹92/unit, ₹9,500 freight) lands at ₹65,490, while Supplier B (₹97/unit, ₹1,500 freight) lands at ₹59,000. Supplier C looks cheapest at ₹85 but requires a 1,000-unit minimum order. Landed total = (qty × unit price + freight) × (1 + tax).
 
-## Screenshots
-| Overview | Buyer Portal |
-|---|---|
-| ![Overview](docs/screenshots/01_overview.png) | ![Buyer Portal](docs/screenshots/02_buyer_portal.png) |
-| **Marketplace** | **Seller Portal** |
-| ![Marketplace](docs/screenshots/03_marketplace.png) | ![Seller Portal](docs/screenshots/04_seller_portal.png) |
+## Overview
 
-![Analytics](docs/screenshots/05_analytics.png)
+![Overview](docs/screenshots/01_overview.png)
+## Marketplace
+![Marketplace](docs/screenshots/03_marketplace.png)
+## Analysis
+![Analytics](docs/screenshots/05_analysis.png)
 
 ## What it does
 - **Two-sided marketplace:** buyers post requirements; sellers create profiles, list products and submit quotations.
