@@ -8,7 +8,6 @@ ProcurePilot AI simplifies the procurement journey by combining data analytics, 
 
 Discover. Compare. Evaluate. Negotiate
 
-🔗 **[Try the live app](https://YOUR-APP.streamlit.app)** · 🎬 **[Interactive tour](https://YOUR-USERNAME.github.io/ProcurePilotAI/)** · 🖥️ **[Slide-style tour](https://YOUR-USERNAME.github.io/ProcurePilotAI/slides.html)**
 
 ## The problem
 The cheapest unit price is often not the cheapest decision. In an illustrative 500-unit example, Supplier A (₹92/unit, ₹9,500 freight) lands at ₹65,490, while Supplier B (₹97/unit, ₹1,500 freight) lands at ₹59,000. Supplier C looks cheapest at ₹85 but requires a 1,000-unit minimum order. Landed total = (qty × unit price + freight) × (1 + tax).
